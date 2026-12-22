@@ -1,6 +1,22 @@
 // Publication list, rendered by assets/render-publications.js.
 // BibTeX entries use String.raw so that LaTeX backslashes (e.g. Gu\'{e}rin) are kept.
 const PUBLICATIONS = [
+    {
+    year: 2026,
+    venue: "Computer Graphics Forum, Eurographics 2027",
+    title: "Authoring Large Scale Desert Scapes",
+    authors: 'Alice Malosse, <span class="me">Hugo Schott</span>, Eric Guérin, Adrien Peytavie, Jeanne Aklalla, Clément Narteau, Eric Galin',
+    summary: "An interactive geomorphology-based distribution process that determines dune type, placement, size and orientation based on environmental parameters.",
+    thumb: "assets/teaser_dune.png",
+    links: { "CGF EG": "https://onlinelibrary.wiley.com/doi/full/10.1111/cgf.70662"},
+    bibtex: String.raw`@article{malosse2026,
+author = {Malosse, A. and Schott, H. and Guérin, E. and Peytavie, A. and Alkalla, J. and Narteau, C. and Galin, E.},
+title = {Authoring Large Scale Desert Scapes},
+journal = {Computer Graphics Forum},
+volume = {n/a},
+number = {n/a},
+}`
+  },
   {
     year: 2026,
     venue: "ACM Trans. Graph., presented at SIGGRAPH 2026",
