@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publications — Hugo Schott</title>
+  <meta name="description" content="Publications | Hugo Schott website.">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap">
+
+      <div class="identity">
+        <a class="avatar-link" href="index.html" aria-label="Home"><img class="avatar" src="assets/avatar.jpg" alt="Hugo Schott"></a>
+        <div>
+          <h1>Hugo Schott</h1>
+          <p class="tagline">PhD Student at LIRIS, Université Lyon 1</p>
+        </div>
+      </div>
+
+      <nav class="tabs" aria-label="Main navigation">
+        <a href="index.html">About</a>
+        <a href="publications.html" aria-current="page">Publications</a>
+        <a href="teaching.html">Teaching</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+
+      <section>
+        <h2>Publications</h2>
+        <div id="pub-list"></div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2026 Hugo Schott. Last update: December 2026.</p>
+    </div>
+  </footer>
+
+  <script src="assets/publications-data.js"></script>
+  <script src="assets/render-publications.js"></script>
+  <script>renderPublications("pub-list");</script>
+
+</body>
+</html>
